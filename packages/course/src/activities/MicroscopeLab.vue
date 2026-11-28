@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import EmoMicroscope from '~icons/fluent-emoji-flat/microscope'
+import EmoCheckMarkButton from '~icons/fluent-emoji-flat/check-mark-button'
+import EmoLightBulb from '~icons/fluent-emoji-flat/light-bulb'
 import IconArrowCycle from '~icons/akar-icons/arrow-cycle'
 import IconArrowRight from '~icons/akar-icons/arrow-right'
 import IconLockOn from '~icons/akar-icons/lock-on'
@@ -242,7 +245,7 @@ const cheekCells = (() => {
 
     <template v-else>
       <div class="intro feedback feedback--info">
-        <span aria-hidden="true">🔬</span>
+        <EmoMicroscope />
         <div>
           <span v-html="t('mic.task')" />
           <div class="intro__vo"><VoiceButton clip="intro-microscope" /></div>
@@ -262,7 +265,7 @@ const cheekCells = (() => {
             >
               <span class="slides__swatch" :class="`sw--${s.id}`" aria-hidden="true" />
               <Bi :t="s.name" />
-              <span v-if="slideDone(s)" class="tick" :aria-label="t('mic.answered')">✓</span>
+              <span v-if="slideDone(s)" class="tick" :aria-label="t('mic.answered')"><EmoCheckMarkButton /></span>
             </button>
           </div>
 
@@ -362,7 +365,7 @@ const cheekCells = (() => {
             </div>
             <Transition name="pop">
               <p v-if="answers[q.id] !== undefined" class="feedback" :class="answers[q.id] === q.answer ? 'feedback--correct' : 'feedback--wrong'">
-                <span aria-hidden="true">{{ answers[q.id] === q.answer ? '✅' : '💡' }}</span>
+                <EmoCheckMarkButton v-if="answers[q.id] === q.answer" /><EmoLightBulb v-else />
                 <span><strong>{{ answers[q.id] === q.answer ? t('act.correct') : t('act.notQuite') }}</strong> <Bi :t="q.explain" /></span>
               </p>
             </Transition>

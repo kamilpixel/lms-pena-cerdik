@@ -21,6 +21,7 @@
   },
   "devDependencies": {
     "@iconify-json/akar-icons": "^1.2.7",
+    "@iconify-json/fluent-emoji-flat": "^1.2.6",
     "@vitejs/plugin-vue": "^6.0.11",
     "archiver": "^8.0.0",
     "typescript": "^6.0.3",

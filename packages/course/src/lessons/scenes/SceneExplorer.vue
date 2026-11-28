@@ -1,4 +1,8 @@
 <script setup lang="ts">
+import EmoHerb from '~icons/fluent-emoji-flat/herb'
+import EmoPawPrints from '~icons/fluent-emoji-flat/paw-prints'
+import EmoLightBulb from '~icons/fluent-emoji-flat/light-bulb'
+import EmoBackhandIndexPointingUp from '~icons/fluent-emoji-flat/backhand-index-pointing-up'
 import { computed, ref } from 'vue'
 import CellAnimal from '../../components/cells/CellAnimal.vue'
 import CellPlant from '../../components/cells/CellPlant.vue'
@@ -27,8 +31,8 @@ const info = computed(() => (selected.value ? PARTS[selected.value] : null))
   <div class="ex">
     <div class="ex__top">
       <div class="toggle" role="radiogroup" :aria-label="t('sc.chooseCell')">
-        <button role="radio" :aria-checked="cell === 'plant'" :class="{ on: cell === 'plant' }" @click="cell = 'plant'">🌿 {{ t('sc.plant') }}</button>
-        <button role="radio" :aria-checked="cell === 'animal'" :class="{ on: cell === 'animal' }" @click="cell = 'animal'">🐾 {{ t('sc.animal') }}</button>
+        <button role="radio" :aria-checked="cell === 'plant'" :class="{ on: cell === 'plant' }" @click="cell = 'plant'"><EmoHerb /> {{ t('sc.plant') }}</button>
+        <button role="radio" :aria-checked="cell === 'animal'" :class="{ on: cell === 'animal' }" @click="cell = 'animal'"><EmoPawPrints /> {{ t('sc.animal') }}</button>
       </div>
       <span class="chip" :class="found.length === total ? '' : 'chip--orange'">{{ t('sc.discovered', { n: found.length, total }) }}</span>
     </div>
@@ -44,9 +48,9 @@ const info = computed(() => (selected.value ? PARTS[selected.value] : null))
             <span v-if="info.plantOnly" class="chip chip--orange">{{ t('sc.plantOnly') }}</span>
           </h3>
           <Bi tag="p" class="fn" :t="info.fn" />
-          <p class="tip">💡 {{ info.tip.ms }}</p>
+          <p class="tip"><EmoLightBulb /> {{ info.tip.ms }}</p>
         </div>
-        <p v-else class="hint">{{ t('sc.tapHint') }}</p>
+        <p v-else class="hint"><EmoBackhandIndexPointingUp /> {{ t('sc.tapHint') }}</p>
       </Transition>
     </div>
 

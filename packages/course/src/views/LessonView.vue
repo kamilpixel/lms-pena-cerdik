@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import EmoStar from '~icons/fluent-emoji-flat/star'
+import EmoCheckMarkButton from '~icons/fluent-emoji-flat/check-mark-button'
+import EmoCrossMark from '~icons/fluent-emoji-flat/cross-mark'
 import IconArrowLeft from '~icons/akar-icons/arrow-left'
 import IconArrowRight from '~icons/akar-icons/arrow-right'
 import IconTextAlignLeft from '~icons/akar-icons/text-align-left'
@@ -74,7 +77,7 @@ function finish() {
             <Bi v-for="(p, i) in step.body.ms" :key="i" tag="p" html :t="{ ms: p, en: step.body.en[i] }" class="para" />
 
             <p v-if="step.keyIdea" class="key">
-              <span aria-hidden="true">⭐</span>
+              <EmoStar />
               <Bi :t="step.keyIdea" />
             </p>
 
@@ -88,7 +91,12 @@ function finish() {
                 <tr v-for="(r, i) in step.table.ms.rows" :key="i">
                   <th scope="row"><Bi :t="{ ms: r[0], en: step.table.en.rows[i][0] }" /></th>
                   <td v-for="(c, j) in r.slice(1)" :key="j" :class="{ yes: c === '✓', no: c === '✗' }">
-                    <Bi :t="{ ms: c, en: step.table.en.rows[i][j + 1] }" />
+                    <template v-if="c === '✓' || c === '✗'">
+                      <EmoCheckMarkButton v-if="c === '✓'" />
+                      <EmoCrossMark v-else />
+                      <span class="sr-only">{{ c === '✓' ? 'Ada' : 'Tiada' }}</span>
+                    </template>
+                    <Bi v-else :t="{ ms: c, en: step.table.en.rows[i][j + 1] }" />
                   </td>
                 </tr>
               </tbody>

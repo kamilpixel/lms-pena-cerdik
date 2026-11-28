@@ -211,3 +211,4 @@ img, svg { max-width: 100%; }
 
 /* Akar Icons (unplugin-icons). Decorative: the text next to them carries the meaning. */
 .ico { width: 1.15em; height: 1.15em; flex-shrink: 0; vertical-align: -0.2em; }
+.feedback > .ico { width: 1.5em; height: 1.5em; }

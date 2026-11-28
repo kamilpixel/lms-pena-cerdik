@@ -1,4 +1,8 @@
 <script setup lang="ts">
+import EmoCheckMarkButton from '~icons/fluent-emoji-flat/check-mark-button'
+import EmoCrossMark from '~icons/fluent-emoji-flat/cross-mark'
+import EmoPartyPopper from '~icons/fluent-emoji-flat/party-popper'
+import EmoLightBulb from '~icons/fluent-emoji-flat/light-bulb'
 import IconArrowRight from '~icons/akar-icons/arrow-right'
 import { computed, nextTick, ref } from 'vue'
 import PageShell from '../components/ui/PageShell.vue'
@@ -168,7 +172,7 @@ function retry() {
         <h2>{{ t('quiz.review') }}</h2>
         <ol>
           <li v-for="(qq, i) in QUESTIONS" :key="qq.id" :class="choices[i] === qq.answer ? 'ok' : 'bad'">
-            <span class="mark" aria-hidden="true">{{ choices[i] === qq.answer ? '✓' : '✗' }}</span>
+            <span class="mark" aria-hidden="true"><EmoCheckMarkButton v-if="choices[i] === qq.answer" /><EmoCrossMark v-else /></span>
             <div>
               <QTags :id="qq.id" />
               <strong class="rv-q"><Bi :t="qq.prompt" /></strong>
@@ -184,7 +188,7 @@ function retry() {
 
     <div v-else class="quiz">
       <div class="feedback feedback--info intro" v-if="index === 0 && !answered">
-        <span aria-hidden="true">✅</span>
+        <EmoCheckMarkButton />
         <div>
           {{ t('quiz.intro') }}
           <div class="intro__vo"><VoiceButton clip="intro-quiz" /></div>
@@ -213,15 +217,15 @@ function retry() {
             >
               <span class="opt__k">{{ String.fromCharCode(65 + i) }}</span>
               <Bi :t="{ ms: o, en: q.options.en[i] }" />
-              <span v-if="answered && i === q.answer" class="opt__m" aria-hidden="true">✓</span>
-              <span v-else-if="chosen === i" class="opt__m" aria-hidden="true">✗</span>
+              <span v-if="answered && i === q.answer" class="opt__m" aria-hidden="true"><EmoCheckMarkButton /></span>
+              <span v-else-if="chosen === i" class="opt__m" aria-hidden="true"><EmoCrossMark /></span>
             </button>
           </div>
 
           <Transition name="pop">
             <div v-if="answered" class="after">
               <p class="feedback" :class="correct ? 'feedback--correct' : 'feedback--wrong'" role="status">
-                <span aria-hidden="true">{{ correct ? '🎉' : '💡' }}</span>
+                <EmoPartyPopper v-if="correct" /><EmoLightBulb v-else />
                 <span><strong>{{ correct ? t('act.correct') : t('act.notQuite') }}</strong> <Bi :t="q.explain" /></span>
               </p>
               <button class="btn btn--accent" @click="advance">

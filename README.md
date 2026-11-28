@@ -21,7 +21,7 @@ This is a fictional portfolio project by Kamil ([kamilpixel](https://kamilpixel.
 - Vue 3, TypeScript, Vite, vue-router
 - Own SCORM 1.2 runtime (`packages/scorm-kit`), tested with Vitest
 - Moodle 4.5 + PostgreSQL in Docker
-- npm workspaces monorepo, deployed on Netlify
+- npm workspaces monorepo, deployed on Cloudflare Pages
 
 ## Install (frontend)
 
@@ -54,6 +54,16 @@ Then in Moodle:
 4. Check the results under the activity's **Reports** and the course **Grades**.
 
 After rebuilding the zip, replace the package in the activity's **Settings**.
+
+## Deploy (Cloudflare Pages)
+
+| Setting | Value |
+|---|---|
+| Framework preset | None |
+| Build command | `npm run build:site` |
+| Build output directory | `packages/course/dist` |
+| Root directory (Advanced) | leave empty |
+| Environment variable | `NODE_VERSION` = `22` |
 
 ## Credits
 

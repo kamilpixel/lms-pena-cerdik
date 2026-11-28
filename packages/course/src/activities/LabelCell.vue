@@ -1,4 +1,9 @@
 <script setup lang="ts">
+import EmoLabel from '~icons/fluent-emoji-flat/label'
+import EmoCheckMarkButton from '~icons/fluent-emoji-flat/check-mark-button'
+import EmoCrossMark from '~icons/fluent-emoji-flat/cross-mark'
+import EmoPartyPopper from '~icons/fluent-emoji-flat/party-popper'
+import EmoLightBulb from '~icons/fluent-emoji-flat/light-bulb'
 import IconArrowRight from '~icons/akar-icons/arrow-right'
 import { computed, onBeforeUnmount, reactive, ref } from 'vue'
 import PageShell from '../components/ui/PageShell.vue'
@@ -171,7 +176,7 @@ function retry() {
     <template v-else>
       <QTags id="label-plant-cell" class="qtags" />
       <div class="feedback feedback--info intro">
-        <span aria-hidden="true">🏷️</span>
+        <EmoLabel />
         <div>
           <span v-html="t('lab.task')" />
           <div class="intro__vo"><VoiceButton clip="intro-label" /></div>
@@ -235,7 +240,7 @@ function retry() {
                 <span class="slot__n">{{ p.n }}</span>
                 <Bi v-if="placed[p.n]" class="slot__lbl" :t="PARTS[placed[p.n]!].name" />
                 <span v-else class="slot__empty">{{ selected ? t('lab.placeHere') : t('lab.dropHere') }}</span>
-                <span v-if="checked" class="slot__mark" aria-hidden="true">{{ isRight(p) ? '✓' : '✗' }}</span>
+                <span v-if="checked" class="slot__mark" aria-hidden="true"><EmoCheckMarkButton v-if="isRight(p)" /><EmoCrossMark v-else /></span>
               </button>
               <p v-if="checked && !isRight(p)" class="answer">{{ t('lab.answer') }} <strong>{{ nm(p.part) }}</strong> <em lang="en">({{ PARTS[p.part].name.en }})</em></p>
             </li>
@@ -245,7 +250,7 @@ function retry() {
             <button v-if="!checked" class="btn btn--accent" :disabled="!allPlaced" @click="check">{{ t('lab.check') }}</button>
             <template v-else>
               <p class="feedback" :class="correctCount === PINS.length ? 'feedback--correct' : 'feedback--wrong'">
-                <span aria-hidden="true">{{ correctCount === PINS.length ? '🎉' : '💡' }}</span>
+                <EmoPartyPopper v-if="correctCount === PINS.length" /><EmoLightBulb v-else />
                 <span>
                   <strong>{{ t('lab.summary', { n: correctCount, total: PINS.length }) }}</strong>
                   {{ correctCount === PINS.length ? t('lab.allRight') : t('lab.someWrong') }}

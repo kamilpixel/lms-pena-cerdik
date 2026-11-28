@@ -1,6 +1,11 @@
 <script setup lang="ts">
+import EmoOpenBook from '~icons/fluent-emoji-flat/open-book'
+import EmoMicroscope from '~icons/fluent-emoji-flat/microscope'
+import EmoCheckMarkButton from '~icons/fluent-emoji-flat/check-mark-button'
+import EmoStopwatch from '~icons/fluent-emoji-flat/stopwatch'
+import EmoSportsMedal from '~icons/fluent-emoji-flat/sports-medal'
 import IconArrowRight from '~icons/akar-icons/arrow-right'
-import { computed } from 'vue'
+import { computed, type Component } from 'vue'
 import ProgressRing from '../components/ui/ProgressRing.vue'
 import Bi from '../components/ui/Bi.vue'
 import { TP_INFO, type TpLevelResult } from '../data/assessment'
@@ -57,7 +62,7 @@ const subline = computed(() => {
 
 const phaseLabel = (p: string) => t(`phase.${p}` as MessageKey)
 
-const PHASE_ICON: Record<string, string> = { Learn: '📖', Try: '🔬', Check: '✅' }
+const PHASE_ICON: Record<string, Component> = { Learn: EmoOpenBook, Try: EmoMicroscope, Check: EmoCheckMarkButton }
 </script>
 
 <template>
@@ -91,14 +96,14 @@ const PHASE_ICON: Record<string, string> = { Learn: '📖', Try: '🔬', Check: 
         </div>
       </div>
       <div class="card stat stat--mini">
-        <span class="stat__icon" aria-hidden="true">⏱️</span>
+        <span class="stat__icon" aria-hidden="true"><EmoStopwatch /></span>
         <div>
           <h2 class="stat__h">{{ fmtTime(totalSeconds) }}</h2>
           <p class="muted">{{ t('dash.time') }}</p>
         </div>
       </div>
       <div class="card stat stat--mini">
-        <span class="stat__icon" aria-hidden="true">🏅</span>
+        <span class="stat__icon" aria-hidden="true"><EmoSportsMedal /></span>
         <div>
           <h2 class="stat__h">{{ statusText }}</h2>
           <p class="muted">{{ t('dash.lmsStatus') }} <code class="st">{{ status }}</code></p>
@@ -127,7 +132,7 @@ const PHASE_ICON: Record<string, string> = { Learn: '📖', Try: '🔬', Check: 
           <span class="tp__n">TP{{ lv.tp }}</span>
           <span class="tp__bar" :style="{ '--w': lv.total ? (lv.correct / lv.total) * 100 + '%' : '0%' }" />
           <span class="tp__meta">
-            <span class="tp__state">{{ tpLabel(lv) }}</span>
+            <span class="tp__state"><EmoCheckMarkButton v-if="lv.total > 0 && lv.answered > 0 && lv.mastered" /> {{ tpLabel(lv) }}</span>
             <small v-if="lv.total">{{ t('tp.items', { correct: lv.correct, total: lv.total }) }}</small>
           </span>
         </li>
@@ -153,14 +158,14 @@ const PHASE_ICON: Record<string, string> = { Learn: '📖', Try: '🔬', Check: 
               :class="`item--${itemState(i)}`"
             >
               <span class="item__phase">
-                <span aria-hidden="true">{{ PHASE_ICON[i.phase] }}</span> {{ phaseLabel(i.phase) }}
+                <component :is="PHASE_ICON[i.phase]" /> {{ phaseLabel(i.phase) }}
                 <span class="item__min">({{ t('dash.min', { n: i.minutes }) }})</span>
               </span>
               <h3><Bi :t="i.title" /></h3>
               <p>{{ ms(i.summary) }}</p>
               <span class="item__foot">
                 <template v-if="itemState(i) === 'done'">
-                  <span class="chip">{{ t('dash.done') }}</span>
+                  <span class="chip"><EmoCheckMarkButton /> {{ t('dash.done') }}</span>
                   <span v-if="i.maxScore" class="item__score">{{ getItemProgress(i.id).best }}/{{ i.maxScore }}</span>
                 </template>
                 <span v-else-if="itemState(i) === 'next'" class="chip chip--orange">{{ t('dash.upNext') }}</span>
