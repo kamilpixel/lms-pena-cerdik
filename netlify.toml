@@ -1,0 +1,12 @@
+# Netlify: repo root is this folder (web/)
+[build]
+  command = "npm ci && npm run build:site"
+  publish = "packages/course/dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

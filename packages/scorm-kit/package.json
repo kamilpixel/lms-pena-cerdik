@@ -1,0 +1,18 @@
+{
+  "name": "@pena-cerdik/scorm-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny SCORM 1.2 toolkit: API discovery, logging connection, in-browser mock LMS runtime and imsmanifest generator.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./manifest": "./src/manifest.js"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}

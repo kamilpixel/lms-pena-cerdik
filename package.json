@@ -1,0 +1,24 @@
+{
+  "name": "pena-cerdik-lms-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pena Cerdik: interactive Science Form 1 e-learning module (Vue 3) packaged as SCORM 1.2 for Moodle. Portfolio demo.",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @pena-cerdik/course",
+    "build": "npm run build -w @pena-cerdik/course",
+    "package:scorm": "npm run package:scorm -w @pena-cerdik/course",
+    "typecheck": "npm run typecheck -w @pena-cerdik/course",
+    "preview": "npm run preview -w @pena-cerdik/course",
+    "vo-script": "npm run vo-script -w @pena-cerdik/course",
+    "build:site": "npm run package:scorm && node scripts/copy-download.mjs",
+    "test": "npm test -w @pena-cerdik/scorm-kit",
+    "audio:compress": "npm run audio:compress -w @pena-cerdik/course"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

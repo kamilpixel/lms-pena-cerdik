@@ -1,0 +1,57 @@
+# Local Moodle for testing the Pena Cerdik SCORM package.
+#   cp .env.example .env    (then edit the password)
+#   docker compose up -d
+#   open http://localhost:8080  (first start takes a few minutes)
+#
+# Image: erseco/alpine-moodle, a lightweight Moodle on Alpine (nginx + PHP-FPM).
+# Pinned to a Moodle 4.5 LTS build so the setup is reproducible.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: moodle
+      POSTGRES_PASSWORD: ${DB_PASS:-moodle}
+      POSTGRES_DB: moodle
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U moodle"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  moodle:
+    image: erseco/alpine-moodle:${MOODLE_TAG:-v4.5.10}
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SITE_URL: ${SITE_URL:-http://localhost:8080}
+      # No spaces: this image passes the value to the installer unquoted
+      MOODLE_SITENAME: PenaCerdikDemo
+      MOODLE_USERNAME: ${MOODLE_USERNAME:-demo}
+      MOODLE_PASSWORD: ${MOODLE_PASSWORD:?Set MOODLE_PASSWORD in .env}
+      MOODLE_EMAIL: ${MOODLE_EMAIL:-demo@example.com}
+      MOODLE_LANGUAGE: en
+      DB_TYPE: pgsql
+      DB_HOST: postgres
+      DB_NAME: moodle
+      DB_USER: moodle
+      DB_PASS: ${DB_PASS:-moodle}
+      # SCORM zips are small, but leave headroom for media-heavy packages
+      post_max_size: 100M
+      upload_max_filesize: 100M
+      client_max_body_size: 100M
+    ports:
+      - "8080:8080"
+    volumes:
+      - moodledata:/var/www/moodledata
+      - moodlehtml:/var/www/html
+
+volumes:
+  postgres:
+  moodledata:
+  moodlehtml:

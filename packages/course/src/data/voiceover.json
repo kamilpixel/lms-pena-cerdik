@@ -1,0 +1,65 @@
+{
+  "_note": "Single source for voice-over (Bahasa Melayu only). Each key = audio file name in public/audio/<key>.mp3. Shown on screen as the narration transcript in BM mode; docs/vo-script.md is generated from this file (npm run vo-script).",
+  "voice": {
+    "style": "Cikgu mesra: suara guru Malaysia yang hangat dan bersemangat, BM baku tetapi tidak kaku, sebutan jelas, tidak terlalu laju. Bercakap dengan pelajar berumur 13 tahun.",
+    "language": "Bahasa Melayu (Malaysia)"
+  },
+  "clips": {
+    "lesson-1-1": {
+      "screen": "Pelajaran 1, Langkah 1: Benda hidup terdiri daripada sel",
+      "text": "Hai, saintis muda! Cuba perhatikan sehelai daun, seekor kucing, atau kulit kamu sendiri. Semua benda hidup terdiri daripada unit yang sangat kecil, yang dipanggil sel. Sel ialah unit asas hidupan. Sel ialah bahagian terkecil benda hidup yang boleh menjalankan proses hidup. Kebanyakan sel sangat kecil, jadi kita perlukan mikroskop untuk melihatnya."
+    },
+    "lesson-1-2": {
+      "screen": "Pelajaran 1, Langkah 2: Robert Hooke menemui sel",
+      "text": "Pada tahun seribu enam ratus enam puluh lima, seorang ahli sains Inggeris bernama Robert Hooke memerhati sekeping gabus yang nipis di bawah mikroskopnya. Beliau nampak banyak ruang kecil seperti kotak. Ruang ini mengingatkan beliau kepada bilik-bilik kecil, jadi beliau menamakannya sel, daripada perkataan Latin cella, yang bermaksud bilik kecil."
+    },
+    "lesson-1-3": {
+      "screen": "Pelajaran 1, Langkah 3: Organisma unisel dan multisel",
+      "text": "Ada benda hidup yang terdiri daripada satu sel sahaja. Kita panggil organisma ini organisma unisel. Contohnya, Amoeba, Paramecium dan yis. Ada pula benda hidup yang terdiri daripada banyak sel yang bekerjasama. Ini ialah organisma multisel, seperti manusia, kucing dan pokok mangga. Mudah sahaja: uni bermaksud satu, multi bermaksud banyak."
+    },
+    "lesson-1-4": {
+      "screen": "Pelajaran 1, Langkah 4: Urutan organisasi sel",
+      "text": "Dalam organisma multisel, sel-sel disusun mengikut tahap. Sel yang sama jenis bergabung membentuk tisu. Tisu-tisu pula membentuk organ, seperti jantung. Organ-organ bekerjasama dalam satu sistem. Akhirnya, semua sistem bergabung membentuk organisma yang lengkap. Sel, tisu, organ, sistem, organisma. Jom, kita cuba guna mikroskop pula!"
+    },
+    "lesson-2-1": {
+      "screen": "Pelajaran 2, Langkah 1: Sel haiwan",
+      "text": "Inilah sel haiwan. Di bahagian luar, ada membran sel. Di dalamnya, ada sitoplasma yang seperti jeli. Nukleus yang bulat mengawal sel, dan mitokondria membebaskan tenaga. Perasan tak? Sel haiwan tiada dinding sel, sebab itulah bentuknya tidak tetap."
+    },
+    "lesson-2-2": {
+      "screen": "Pelajaran 2, Langkah 2: Sel tumbuhan",
+      "text": "Sekarang, lihat sel tumbuhan pula. Sel tumbuhan juga ada membran sel, sitoplasma, nukleus dan mitokondria. Tetapi sel tumbuhan ada tiga struktur tambahan: dinding sel yang kuat, kloroplas yang berwarna hijau, dan satu vakuol yang besar di tengah. Dinding sel inilah yang memberikan sel tumbuhan bentuk yang tetap."
+    },
+    "lesson-2-3": {
+      "screen": "Pelajaran 2, Langkah 3: Cari perbezaannya",
+      "text": "Mari kita bandingkan. Kedua-dua sel ada nukleus, sitoplasma, membran sel dan mitokondria. Hanya sel tumbuhan yang ada dinding sel, kloroplas dan vakuol yang besar. Ini satu tip: kalau kamu nampak dinding sel atau kloroplas, itu sel tumbuhan!"
+    },
+    "lesson-3-1": {
+      "screen": "Pelajaran 3, Langkah 1: Teroka sel",
+      "text": "Setiap bahagian sel ada tugasnya sendiri. Ketik setiap struktur untuk mengetahui fungsinya. Cuba sel tumbuhan dan juga sel haiwan. Boleh tak kamu temui kesemua tujuh bahagian?"
+    },
+    "lesson-3-2": {
+      "screen": "Pelajaran 3, Langkah 2: Rumusan",
+      "text": "Syabas! Mari kita rumuskan. Nukleus mengawal semua aktiviti sel. Membran sel mengawal bahan yang masuk dan keluar. Sitoplasma ialah tempat tindak balas kimia berlaku. Mitokondria membebaskan tenaga. Dalam sel tumbuhan pula, dinding sel memberi sokongan, kloroplas menghasilkan makanan melalui fotosintesis, dan vakuol menyimpan air. Sekarang, kamu sudah bersedia untuk kuiz!"
+    },
+    "intro-microscope": {
+      "screen": "Aktiviti: Makmal mikroskop (arahan)",
+      "text": "Selamat datang ke makmal mikroskop! Pilih satu slaid, tukar ke kanta empat puluh kali, kemudian pusingkan tombol fokus sehingga sel kelihatan jelas. Bila imej sudah jelas, jawab soalan-soalannya. Semoga berjaya!"
+    },
+    "intro-label": {
+      "screen": "Aktiviti: Labelkan sel tumbuhan (arahan)",
+      "text": "Seret setiap label ke bahagian sel tumbuhan yang betul. Kamu juga boleh ketik label dahulu, kemudian ketik kotak nombor. Bila sudah sedia, tekan Semak jawapan."
+    },
+    "intro-quiz": {
+      "screen": "Aktiviti: Kuiz semakan bab (arahan)",
+      "text": "Masa untuk semakan pantas! Ada lima soalan. Pilih jawapan yang terbaik, dan kamu akan terus dapat maklum balas. Ambil masa, dan buat yang terbaik ya."
+    },
+    "feedback-great": {
+      "screen": "Keputusan: Markah tinggi",
+      "text": "Hebat! Kamu memang faham tentang sel."
+    },
+    "feedback-try": {
+      "screen": "Keputusan: Teruskan mencuba",
+      "text": "Cubaan yang baik! Ulang kaji pelajaran tadi dan cuba sekali lagi. Kamu pasti boleh!"
+    }
+  }
+}
