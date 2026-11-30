@@ -174,7 +174,6 @@ const ms = {
   'sc.multi': 'Multisel',
   'sc.multiSub': 'banyak sel, cth. manusia',
   'sc.hooke': '1665, gabus / cork',
-  'sc.zoomAria': 'Sehelai daun dilihat melalui kanta pembesar menunjukkan ia terdiri daripada banyak sel kecil',
   'sc.hookeAria': 'Mikroskop Robert Hooke dan sel gabus seperti kotak yang dilihatnya pada tahun 1665',
   'sc.uniAria': 'Kiri: Amoeba, organisma unisel. Kanan: organisma multisel yang terdiri daripada banyak sel.',
   'sc.hierAria': 'Urutan organisasi sel: sel, tisu, organ, sistem, organisma',
