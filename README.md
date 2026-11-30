@@ -6,7 +6,7 @@ This is a fictional portfolio project by Kamil ([kamilpixel](https://kamilpixel.
 
 [Live demo](https://lms.kamilpixel.com)
 
-<img src="docs/microscope.png" alt="Microscope lab activity" width="500" height="500">
+<img src="docs/lesson-1.png" alt="Lesson 1: What is a cell? with the AI-generated leaf-to-cells video" width="560">
 
 ## What it does
 
