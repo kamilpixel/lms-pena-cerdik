@@ -1,6 +1,5 @@
 import type { Component } from 'vue'
 import type { Localized } from '../i18n'
-import SceneZoom from './scenes/SceneZoom.vue'
 import SceneHooke from './scenes/SceneHooke.vue'
 import SceneUniMulti from './scenes/SceneUniMulti.vue'
 import SceneHierarchy from './scenes/SceneHierarchy.vue'
@@ -8,6 +7,7 @@ import SceneReveal from './scenes/SceneReveal.vue'
 import SceneCompare from './scenes/SceneCompare.vue'
 import SceneExplorer from './scenes/SceneExplorer.vue'
 import SceneSummary from './scenes/SceneSummary.vue'
+import SceneVideo from './scenes/SceneVideo.vue'
 
 export interface LessonStep {
   title: Localized
@@ -45,7 +45,17 @@ export const LESSONS: Record<string, Lesson> = {
         },
         keyIdea: { ms: 'Sel = unit asas hidupan.', en: 'Cell = the basic unit of life.' },
         vo: 'lesson-1-1',
-        scene: SceneZoom,
+        scene: SceneVideo,
+        sceneProps: {
+          src: './video/leaf-to-cells.mp4',
+          poster: './video/leaf-to-cells-poster.jpg',
+          label: {
+            ms: 'Video zum dari sehelai daun ke sel-sel daun di bawah mikroskop',
+            en: 'Video zooming from a leaf into its cells under a microscope',
+          },
+          title: { ms: 'Dari daun ke sel', en: 'From a leaf to its cells' },
+          seconds: 12,
+        },
       },
       {
         title: { ms: 'Robert Hooke menemui “sel”', en: 'Robert Hooke discovers “cells”' },
@@ -139,6 +149,35 @@ export const LESSONS: Record<string, Lesson> = {
         sceneProps: { cell: 'plant' },
       },
       {
+        title: { ms: 'Zum masuk ke dalam sel tumbuhan', en: 'Zoom into a plant cell' },
+        body: {
+          ms: [
+            'Tonton video ini untuk melihat sel tumbuhan dengan lebih dekat.',
+            'Perhatikan label yang muncul: <strong>dinding sel</strong>, <strong>nukleus</strong>, <strong>kloroplas</strong>, <strong>sitoplasma</strong> dan <strong>vakuol</strong>.',
+          ],
+          en: [
+            'Watch this video to see a plant cell up close.',
+            'Look out for the labels: <strong>cell wall</strong>, <strong>nucleus</strong>, <strong>chloroplast</strong>, <strong>cytoplasm</strong> and <strong>vacuole</strong>.',
+          ],
+        },
+        keyIdea: {
+          ms: 'Vakuol yang besar menolak nukleus ke tepi sel.',
+          en: 'The large vacuole pushes the nucleus to the side of the cell.',
+        },
+        vo: 'lesson-2-3',
+        scene: SceneVideo,
+        sceneProps: {
+          src: './video/plant-cell-zoom.mp4',
+          poster: './video/plant-cell-zoom-poster.jpg',
+          label: {
+            ms: 'Video sel tumbuhan berlabel: dinding sel, nukleus, kloroplas, sitoplasma dan vakuol',
+            en: 'Labelled plant cell video: cell wall, nucleus, chloroplast, cytoplasm and vacuole',
+          },
+          title: { ms: 'Bahagian sel tumbuhan', en: 'Parts of a plant cell' },
+          seconds: 10,
+        },
+      },
+      {
         title: { ms: 'Cari perbezaannya', en: 'Spot the difference' },
         body: {
           ms: ['Gunakan butang togol untuk menyerlahkan struktur yang dikongsi dan struktur yang hanya ada pada sel tumbuhan.'],
@@ -148,7 +187,7 @@ export const LESSONS: Record<string, Lesson> = {
           ms: 'Nampak dinding sel atau kloroplas? Itu sel tumbuhan!',
           en: 'See a cell wall or chloroplasts? It’s a plant cell!',
         },
-        vo: 'lesson-2-3',
+        vo: 'lesson-2-4',
         scene: SceneCompare,
         table: {
           ms: {

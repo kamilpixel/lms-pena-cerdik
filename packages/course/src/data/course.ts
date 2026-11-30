@@ -64,8 +64,8 @@ export const ITEMS: CourseItem[] = [
     title: { ms: 'Sel haiwan dan sel tumbuhan', en: 'Animal cell vs plant cell' },
     summary: { ms: 'Kenal pasti persamaan dan apa yang hanya ada pada tumbuhan.', en: 'Spot what they share and what only plants have.' },
     route: '/lesson/lesson-2',
-    stepCount: 3,
-    minutes: 4,
+    stepCount: 4,
+    minutes: 5,
   },
   {
     id: 'label-cell',

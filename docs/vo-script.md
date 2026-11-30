@@ -25,14 +25,15 @@ Tip: nombor ditulis dalam perkataan ("seribu enam ratus enam puluh lima") supaya
 | 4 | `lesson-1-4.mp3` | Pelajaran 1, Langkah 4: Urutan organisasi sel |
 | 5 | `lesson-2-1.mp3` | Pelajaran 2, Langkah 1: Sel haiwan |
 | 6 | `lesson-2-2.mp3` | Pelajaran 2, Langkah 2: Sel tumbuhan |
-| 7 | `lesson-2-3.mp3` | Pelajaran 2, Langkah 3: Cari perbezaannya |
-| 8 | `lesson-3-1.mp3` | Pelajaran 3, Langkah 1: Teroka sel |
-| 9 | `lesson-3-2.mp3` | Pelajaran 3, Langkah 2: Rumusan |
-| 10 | `intro-microscope.mp3` | Aktiviti: Makmal mikroskop (arahan) |
-| 11 | `intro-label.mp3` | Aktiviti: Labelkan sel tumbuhan (arahan) |
-| 12 | `intro-quiz.mp3` | Aktiviti: Kuiz semakan bab (arahan) |
-| 13 | `feedback-great.mp3` | Keputusan: Markah tinggi |
-| 14 | `feedback-try.mp3` | Keputusan: Teruskan mencuba |
+| 7 | `lesson-2-3.mp3` | Pelajaran 2, Langkah 3: Zum masuk ke dalam sel tumbuhan |
+| 8 | `lesson-2-4.mp3` | Pelajaran 2, Langkah 4: Cari perbezaannya |
+| 9 | `lesson-3-1.mp3` | Pelajaran 3, Langkah 1: Teroka sel |
+| 10 | `lesson-3-2.mp3` | Pelajaran 3, Langkah 2: Rumusan |
+| 11 | `intro-microscope.mp3` | Aktiviti: Makmal mikroskop (arahan) |
+| 12 | `intro-label.mp3` | Aktiviti: Labelkan sel tumbuhan (arahan) |
+| 13 | `intro-quiz.mp3` | Aktiviti: Kuiz semakan bab (arahan) |
+| 14 | `feedback-great.mp3` | Keputusan: Markah tinggi |
+| 15 | `feedback-try.mp3` | Keputusan: Teruskan mencuba |
 
 ---
 
@@ -86,13 +87,21 @@ Sekarang, lihat sel tumbuhan pula. Sel tumbuhan juga ada membran sel, sitoplasma
 
 ## 7. `lesson-2-3.mp3`
 
-*Pelajaran 2, Langkah 3: Cari perbezaannya*
+*Pelajaran 2, Langkah 3: Zum masuk ke dalam sel tumbuhan*
+
+```text
+Jom kita zum masuk ke dalam sehelai daun dan lihat sel tumbuhan dengan lebih dekat. Di bahagian paling luar, ada dinding sel. Kloroplas yang hijau tersusun di sepanjang sitoplasma. Di tengah, ada satu vakuol yang sangat besar. Vakuol inilah yang menolak nukleus ke tepi sel. Tekan main untuk tonton video ini.
+```
+
+## 8. `lesson-2-4.mp3`
+
+*Pelajaran 2, Langkah 4: Cari perbezaannya*
 
 ```text
 Mari kita bandingkan. Kedua-dua sel ada nukleus, sitoplasma, membran sel dan mitokondria. Hanya sel tumbuhan yang ada dinding sel, kloroplas dan vakuol yang besar. Ini satu tip: kalau kamu nampak dinding sel atau kloroplas, itu sel tumbuhan!
 ```
 
-## 8. `lesson-3-1.mp3`
+## 9. `lesson-3-1.mp3`
 
 *Pelajaran 3, Langkah 1: Teroka sel*
 
@@ -100,7 +109,7 @@ Mari kita bandingkan. Kedua-dua sel ada nukleus, sitoplasma, membran sel dan mit
 Setiap bahagian sel ada tugasnya sendiri. Ketik setiap struktur untuk mengetahui fungsinya. Cuba sel tumbuhan dan juga sel haiwan. Boleh tak kamu temui kesemua tujuh bahagian?
 ```
 
-## 9. `lesson-3-2.mp3`
+## 10. `lesson-3-2.mp3`
 
 *Pelajaran 3, Langkah 2: Rumusan*
 
@@ -108,7 +117,7 @@ Setiap bahagian sel ada tugasnya sendiri. Ketik setiap struktur untuk mengetahui
 Syabas! Mari kita rumuskan. Nukleus mengawal semua aktiviti sel. Membran sel mengawal bahan yang masuk dan keluar. Sitoplasma ialah tempat tindak balas kimia berlaku. Mitokondria membebaskan tenaga. Dalam sel tumbuhan pula, dinding sel memberi sokongan, kloroplas menghasilkan makanan melalui fotosintesis, dan vakuol menyimpan air. Sekarang, kamu sudah bersedia untuk kuiz!
 ```
 
-## 10. `intro-microscope.mp3`
+## 11. `intro-microscope.mp3`
 
 *Aktiviti: Makmal mikroskop (arahan)*
 
@@ -116,7 +125,7 @@ Syabas! Mari kita rumuskan. Nukleus mengawal semua aktiviti sel. Membran sel men
 Selamat datang ke makmal mikroskop! Pilih satu slaid, tukar ke kanta empat puluh kali, kemudian pusingkan tombol fokus sehingga sel kelihatan jelas. Bila imej sudah jelas, jawab soalan-soalannya. Semoga berjaya!
 ```
 
-## 11. `intro-label.mp3`
+## 12. `intro-label.mp3`
 
 *Aktiviti: Labelkan sel tumbuhan (arahan)*
 
@@ -124,7 +133,7 @@ Selamat datang ke makmal mikroskop! Pilih satu slaid, tukar ke kanta empat puluh
 Seret setiap label ke bahagian sel tumbuhan yang betul. Kamu juga boleh ketik label dahulu, kemudian ketik kotak nombor. Bila sudah sedia, tekan Semak jawapan.
 ```
 
-## 12. `intro-quiz.mp3`
+## 13. `intro-quiz.mp3`
 
 *Aktiviti: Kuiz semakan bab (arahan)*
 
@@ -132,7 +141,7 @@ Seret setiap label ke bahagian sel tumbuhan yang betul. Kamu juga boleh ketik la
 Masa untuk semakan pantas! Ada lima soalan. Pilih jawapan yang terbaik, dan kamu akan terus dapat maklum balas. Ambil masa, dan buat yang terbaik ya.
 ```
 
-## 13. `feedback-great.mp3`
+## 14. `feedback-great.mp3`
 
 *Keputusan: Markah tinggi*
 
@@ -140,7 +149,7 @@ Masa untuk semakan pantas! Ada lima soalan. Pilih jawapan yang terbaik, dan kamu
 Hebat! Kamu memang faham tentang sel.
 ```
 
-## 14. `feedback-try.mp3`
+## 15. `feedback-try.mp3`
 
 *Keputusan: Teruskan mencuba*
 

@@ -67,8 +67,9 @@ After rebuilding the zip, replace the package in the activity's **Settings**.
 
 ## Credits
 
-- Illustrations and logo: hand-built SVG by Kamil
+- Illustrations and logo: SVG designed by Kamil with AI assistance from Claude
 - Fonts: [Baloo 2](https://fonts.google.com/specimen/Baloo+2) and [Nunito](https://fonts.google.com/specimen/Nunito), SIL Open Font License
+- Lesson videos: start and end frames generated with Nano Banana Pro, animated with Omni Flash (both in Google Flow), then trimmed and labelled by Kamil with AI assistance from Claude (raw clips in `media-src/`)
 - Voice-over: AI-generated with [ElevenLabs](https://elevenlabs.io), script in `docs/vo-script.md`
 - Built with help from Claude (AI coding assistant)
 
